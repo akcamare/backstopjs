@@ -1,0 +1,17 @@
+{
+  "name": "chicago-business-law-review-backstop",
+  "version": "1.0.0",
+  "description": "BackstopJS visual regression tests for Chicago Business Law Review",
+  "scripts": {
+    "generate": "node generate-scenarios.js",
+    "reference": "backstop reference --config=backstop.json",
+    "test": "backstop test --config=backstop.json",
+    "approve": "backstop approve --config=backstop.json",
+    "open": "backstop openReport --config=backstop.json"
+  },
+  "dependencies": {
+    "backstopjs": "^6.3.25",
+    "node-fetch": "^2.7.0",
+    "xml2js": "^0.6.2"
+  }
+}

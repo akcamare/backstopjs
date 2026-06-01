@@ -1,0 +1,1320 @@
+{
+  "id": "chicago-business-law-review",
+  "viewports": [
+    { "label": "mobile",  "width": 375,  "height": 812 },
+    { "label": "tablet",  "width": 768,  "height": 1024 },
+    { "label": "desktop", "width": 1440, "height": 900 }
+  ],
+  "onBeforeScript": "puppet/onBefore.js",
+  "onReadyScript": "puppet/onReady.js",
+  "scenarios": [
+    {
+      "label": "Home",
+      "url": "https://q2-main-26-chicago-business-law-review.pantheonsite.io/",
+      "referenceUrl": "https://businesslawreview.uchicago.edu/",
+      "delay": 500,
+      "hideSelectors": [],
+      "removeSelectors": [],
+      "selectors": ["document"],
+      "selectorExpansion": true,
+      "misMatchThreshold": 0.1,
+      "requireSameDimensions": false
+    },
+    {
+      "label": "print-archive > tyson and leviathan usda rulemaking and psa harm competition requirement",
+      "url": "https://q2-main-26-chicago-business-law-review.pantheonsite.io/print-archive/tyson-and-leviathan-usda-rulemaking-and-psa-harm-competition-requirement",
+      "referenceUrl": "https://businesslawreview.uchicago.edu/print-archive/tyson-and-leviathan-usda-rulemaking-and-psa-harm-competition-requirement",
+      "delay": 500,
+      "selectors": ["document"],
+      "selectorExpansion": true,
+      "misMatchThreshold": 0.1,
+      "requireSameDimensions": false
+    },
+    {
+      "label": "print-archive > kalven corporations should profit corporations adopt public statement policies",
+      "url": "https://q2-main-26-chicago-business-law-review.pantheonsite.io/print-archive/kalven-corporations-should-profit-corporations-adopt-public-statement-policies",
+      "referenceUrl": "https://businesslawreview.uchicago.edu/print-archive/kalven-corporations-should-profit-corporations-adopt-public-statement-policies",
+      "delay": 500,
+      "selectors": ["document"],
+      "selectorExpansion": true,
+      "misMatchThreshold": 0.1,
+      "requireSameDimensions": false
+    },
+    {
+      "label": "print-archive > power shape political",
+      "url": "https://q2-main-26-chicago-business-law-review.pantheonsite.io/print-archive/power-shape-political",
+      "referenceUrl": "https://businesslawreview.uchicago.edu/print-archive/power-shape-political",
+      "delay": 500,
+      "selectors": ["document"],
+      "selectorExpansion": true,
+      "misMatchThreshold": 0.1,
+      "requireSameDimensions": false
+    },
+    {
+      "label": "print-archive > political freedom and economic constraints political setting problem twelve",
+      "url": "https://q2-main-26-chicago-business-law-review.pantheonsite.io/print-archive/political-freedom-and-economic-constraints-political-setting-problem-twelve",
+      "referenceUrl": "https://businesslawreview.uchicago.edu/print-archive/political-freedom-and-economic-constraints-political-setting-problem-twelve",
+      "delay": 500,
+      "selectors": ["document"],
+      "selectorExpansion": true,
+      "misMatchThreshold": 0.1,
+      "requireSameDimensions": false
+    },
+    {
+      "label": "online-archive > fair accountability pharmaceutical companies its time discard learned intermediary",
+      "url": "https://q2-main-26-chicago-business-law-review.pantheonsite.io/online-archive/fair-accountability-pharmaceutical-companies-its-time-discard-learned-intermediary",
+      "referenceUrl": "https://businesslawreview.uchicago.edu/online-archive/fair-accountability-pharmaceutical-companies-its-time-discard-learned-intermediary",
+      "delay": 500,
+      "selectors": ["document"],
+      "selectorExpansion": true,
+      "misMatchThreshold": 0.1,
+      "requireSameDimensions": false
+    },
+    {
+      "label": "online-archive > spot difference examining secs treatment bitcoin futures and spot exchange traded",
+      "url": "https://q2-main-26-chicago-business-law-review.pantheonsite.io/online-archive/spot-difference-examining-secs-treatment-bitcoin-futures-and-spot-exchange-traded",
+      "referenceUrl": "https://businesslawreview.uchicago.edu/online-archive/spot-difference-examining-secs-treatment-bitcoin-futures-and-spot-exchange-traded",
+      "delay": 500,
+      "selectors": ["document"],
+      "selectorExpansion": true,
+      "misMatchThreshold": 0.1,
+      "requireSameDimensions": false
+    },
+    {
+      "label": "print-archive > horizons risk climate stress and federal reserve",
+      "url": "https://q2-main-26-chicago-business-law-review.pantheonsite.io/print-archive/horizons-risk-climate-stress-and-federal-reserve",
+      "referenceUrl": "https://businesslawreview.uchicago.edu/print-archive/horizons-risk-climate-stress-and-federal-reserve",
+      "delay": 500,
+      "selectors": ["document"],
+      "selectorExpansion": true,
+      "misMatchThreshold": 0.1,
+      "requireSameDimensions": false
+    },
+    {
+      "label": "print-archive > commitment rule insolvency forum",
+      "url": "https://q2-main-26-chicago-business-law-review.pantheonsite.io/print-archive/commitment-rule-insolvency-forum",
+      "referenceUrl": "https://businesslawreview.uchicago.edu/print-archive/commitment-rule-insolvency-forum",
+      "delay": 500,
+      "selectors": ["document"],
+      "selectorExpansion": true,
+      "misMatchThreshold": 0.1,
+      "requireSameDimensions": false
+    },
+    {
+      "label": "print-archive > event contracts are step too far derivatives regulation",
+      "url": "https://q2-main-26-chicago-business-law-review.pantheonsite.io/print-archive/event-contracts-are-step-too-far-derivatives-regulation",
+      "referenceUrl": "https://businesslawreview.uchicago.edu/print-archive/event-contracts-are-step-too-far-derivatives-regulation",
+      "delay": 500,
+      "selectors": ["document"],
+      "selectorExpansion": true,
+      "misMatchThreshold": 0.1,
+      "requireSameDimensions": false
+    },
+    {
+      "label": "print-archive > captured innovation technology monopoly response transformational development",
+      "url": "https://q2-main-26-chicago-business-law-review.pantheonsite.io/print-archive/captured-innovation-technology-monopoly-response-transformational-development",
+      "referenceUrl": "https://businesslawreview.uchicago.edu/print-archive/captured-innovation-technology-monopoly-response-transformational-development",
+      "delay": 500,
+      "selectors": ["document"],
+      "selectorExpansion": true,
+      "misMatchThreshold": 0.1,
+      "requireSameDimensions": false
+    },
+    {
+      "label": "print-archive > ftc and cpras regulation dark patterns cookie consent notices",
+      "url": "https://q2-main-26-chicago-business-law-review.pantheonsite.io/print-archive/ftc-and-cpras-regulation-dark-patterns-cookie-consent-notices",
+      "referenceUrl": "https://businesslawreview.uchicago.edu/print-archive/ftc-and-cpras-regulation-dark-patterns-cookie-consent-notices",
+      "delay": 500,
+      "selectors": ["document"],
+      "selectorExpansion": true,
+      "misMatchThreshold": 0.1,
+      "requireSameDimensions": false
+    },
+    {
+      "label": "print-archive > co conspirator exception illinois brick mandatory joinder direct purchaser co",
+      "url": "https://q2-main-26-chicago-business-law-review.pantheonsite.io/print-archive/co-conspirator-exception-illinois-brick-mandatory-joinder-direct-purchaser-co",
+      "referenceUrl": "https://businesslawreview.uchicago.edu/print-archive/co-conspirator-exception-illinois-brick-mandatory-joinder-direct-purchaser-co",
+      "delay": 500,
+      "selectors": ["document"],
+      "selectorExpansion": true,
+      "misMatchThreshold": 0.1,
+      "requireSameDimensions": false
+    },
+    {
+      "label": "print-archive > resolving american semiconductor challenges through making itc preferred forum",
+      "url": "https://q2-main-26-chicago-business-law-review.pantheonsite.io/print-archive/resolving-american-semiconductor-challenges-through-making-itc-preferred-forum",
+      "referenceUrl": "https://businesslawreview.uchicago.edu/print-archive/resolving-american-semiconductor-challenges-through-making-itc-preferred-forum",
+      "delay": 500,
+      "selectors": ["document"],
+      "selectorExpansion": true,
+      "misMatchThreshold": 0.1,
+      "requireSameDimensions": false
+    },
+    {
+      "label": "online-archive > there always money banana stand importance fee awards vindicating shareholder voting",
+      "url": "https://q2-main-26-chicago-business-law-review.pantheonsite.io/online-archive/there-always-money-banana-stand-importance-fee-awards-vindicating-shareholder-voting",
+      "referenceUrl": "https://businesslawreview.uchicago.edu/online-archive/there-always-money-banana-stand-importance-fee-awards-vindicating-shareholder-voting",
+      "delay": 500,
+      "selectors": ["document"],
+      "selectorExpansion": true,
+      "misMatchThreshold": 0.1,
+      "requireSameDimensions": false
+    },
+    {
+      "label": "online-archive > forthcoming litigation companies employ dark patterns",
+      "url": "https://q2-main-26-chicago-business-law-review.pantheonsite.io/online-archive/forthcoming-litigation-companies-employ-dark-patterns",
+      "referenceUrl": "https://businesslawreview.uchicago.edu/online-archive/forthcoming-litigation-companies-employ-dark-patterns",
+      "delay": 500,
+      "selectors": ["document"],
+      "selectorExpansion": true,
+      "misMatchThreshold": 0.1,
+      "requireSameDimensions": false
+    },
+    {
+      "label": "online-archive > materiality reasonable investor and secs new climate related disclosures rule",
+      "url": "https://q2-main-26-chicago-business-law-review.pantheonsite.io/online-archive/materiality-reasonable-investor-and-secs-new-climate-related-disclosures-rule",
+      "referenceUrl": "https://businesslawreview.uchicago.edu/online-archive/materiality-reasonable-investor-and-secs-new-climate-related-disclosures-rule",
+      "delay": 500,
+      "selectors": ["document"],
+      "selectorExpansion": true,
+      "misMatchThreshold": 0.1,
+      "requireSameDimensions": false
+    },
+    {
+      "label": "online-archive > potential antitrust implications tying hardware ai",
+      "url": "https://q2-main-26-chicago-business-law-review.pantheonsite.io/online-archive/potential-antitrust-implications-tying-hardware-ai",
+      "referenceUrl": "https://businesslawreview.uchicago.edu/online-archive/potential-antitrust-implications-tying-hardware-ai",
+      "delay": 500,
+      "selectors": ["document"],
+      "selectorExpansion": true,
+      "misMatchThreshold": 0.1,
+      "requireSameDimensions": false
+    },
+    {
+      "label": "online-archive > equitable estoppel against federal government case sec v coinbase",
+      "url": "https://q2-main-26-chicago-business-law-review.pantheonsite.io/online-archive/equitable-estoppel-against-federal-government-case-sec-v-coinbase",
+      "referenceUrl": "https://businesslawreview.uchicago.edu/online-archive/equitable-estoppel-against-federal-government-case-sec-v-coinbase",
+      "delay": 500,
+      "selectors": ["document"],
+      "selectorExpansion": true,
+      "misMatchThreshold": 0.1,
+      "requireSameDimensions": false
+    },
+    {
+      "label": "print-archive > potential fiduciary implications presented shareholder agreements post dgcl section",
+      "url": "https://q2-main-26-chicago-business-law-review.pantheonsite.io/print-archive/potential-fiduciary-implications-presented-shareholder-agreements-post-dgcl-section",
+      "referenceUrl": "https://businesslawreview.uchicago.edu/print-archive/potential-fiduciary-implications-presented-shareholder-agreements-post-dgcl-section",
+      "delay": 500,
+      "selectors": ["document"],
+      "selectorExpansion": true,
+      "misMatchThreshold": 0.1,
+      "requireSameDimensions": false
+    },
+    {
+      "label": "print-archive > mandatory financial disclosures total regulatory takings",
+      "url": "https://q2-main-26-chicago-business-law-review.pantheonsite.io/print-archive/mandatory-financial-disclosures-total-regulatory-takings",
+      "referenceUrl": "https://businesslawreview.uchicago.edu/print-archive/mandatory-financial-disclosures-total-regulatory-takings",
+      "delay": 500,
+      "selectors": ["document"],
+      "selectorExpansion": true,
+      "misMatchThreshold": 0.1,
+      "requireSameDimensions": false
+    },
+    {
+      "label": "print-archive > cost qui tam assessing constitutional challenges false claims act",
+      "url": "https://q2-main-26-chicago-business-law-review.pantheonsite.io/print-archive/cost-qui-tam-assessing-constitutional-challenges-false-claims-act",
+      "referenceUrl": "https://businesslawreview.uchicago.edu/print-archive/cost-qui-tam-assessing-constitutional-challenges-false-claims-act",
+      "delay": 500,
+      "selectors": ["document"],
+      "selectorExpansion": true,
+      "misMatchThreshold": 0.1,
+      "requireSameDimensions": false
+    },
+    {
+      "label": "print-archive > corporate law competition eu revisited italian corporations moving north and missing",
+      "url": "https://q2-main-26-chicago-business-law-review.pantheonsite.io/print-archive/corporate-law-competition-eu-revisited-italian-corporations-moving-north-and-missing",
+      "referenceUrl": "https://businesslawreview.uchicago.edu/print-archive/corporate-law-competition-eu-revisited-italian-corporations-moving-north-and-missing",
+      "delay": 500,
+      "selectors": ["document"],
+      "selectorExpansion": true,
+      "misMatchThreshold": 0.1,
+      "requireSameDimensions": false
+    },
+    {
+      "label": "print-archive > regulating cryptocurrency non custodial service providers through bank secrecy act",
+      "url": "https://q2-main-26-chicago-business-law-review.pantheonsite.io/print-archive/regulating-cryptocurrency-non-custodial-service-providers-through-bank-secrecy-act",
+      "referenceUrl": "https://businesslawreview.uchicago.edu/print-archive/regulating-cryptocurrency-non-custodial-service-providers-through-bank-secrecy-act",
+      "delay": 500,
+      "selectors": ["document"],
+      "selectorExpansion": true,
+      "misMatchThreshold": 0.1,
+      "requireSameDimensions": false
+    },
+    {
+      "label": "print-archive > finance common good",
+      "url": "https://q2-main-26-chicago-business-law-review.pantheonsite.io/print-archive/finance-common-good",
+      "referenceUrl": "https://businesslawreview.uchicago.edu/print-archive/finance-common-good",
+      "delay": 500,
+      "selectors": ["document"],
+      "selectorExpansion": true,
+      "misMatchThreshold": 0.1,
+      "requireSameDimensions": false
+    },
+    {
+      "label": "print-archive > political carbon cycle",
+      "url": "https://q2-main-26-chicago-business-law-review.pantheonsite.io/print-archive/political-carbon-cycle",
+      "referenceUrl": "https://businesslawreview.uchicago.edu/print-archive/political-carbon-cycle",
+      "delay": 500,
+      "selectors": ["document"],
+      "selectorExpansion": true,
+      "misMatchThreshold": 0.1,
+      "requireSameDimensions": false
+    },
+    {
+      "label": "print-archive > generative ai meets section 230 future liability and its implications startup",
+      "url": "https://q2-main-26-chicago-business-law-review.pantheonsite.io/print-archive/generative-ai-meets-section-230-future-liability-and-its-implications-startup",
+      "referenceUrl": "https://businesslawreview.uchicago.edu/print-archive/generative-ai-meets-section-230-future-liability-and-its-implications-startup",
+      "delay": 500,
+      "selectors": ["document"],
+      "selectorExpansion": true,
+      "misMatchThreshold": 0.1,
+      "requireSameDimensions": false
+    },
+    {
+      "label": "symposia > 2025 rethinking going public innovation access and accountability modern capital markets",
+      "url": "https://q2-main-26-chicago-business-law-review.pantheonsite.io/symposia/2025-rethinking-going-public-innovation-access-and-accountability-modern-capital-markets",
+      "referenceUrl": "https://businesslawreview.uchicago.edu/symposia/2025-rethinking-going-public-innovation-access-and-accountability-modern-capital-markets",
+      "delay": 500,
+      "selectors": ["document"],
+      "selectorExpansion": true,
+      "misMatchThreshold": 0.1,
+      "requireSameDimensions": false
+    },
+    {
+      "label": "print-archive > domestic corporations and alien tort statute",
+      "url": "https://q2-main-26-chicago-business-law-review.pantheonsite.io/print-archive/domestic-corporations-and-alien-tort-statute",
+      "referenceUrl": "https://businesslawreview.uchicago.edu/print-archive/domestic-corporations-and-alien-tort-statute",
+      "delay": 500,
+      "selectors": ["document"],
+      "selectorExpansion": true,
+      "misMatchThreshold": 0.1,
+      "requireSameDimensions": false
+    },
+    {
+      "label": "online-archive > public interest and politics how ftc v kroger illustrates modern role state attorney",
+      "url": "https://q2-main-26-chicago-business-law-review.pantheonsite.io/online-archive/public-interest-and-politics-how-ftc-v-kroger-illustrates-modern-role-state-attorney",
+      "referenceUrl": "https://businesslawreview.uchicago.edu/online-archive/public-interest-and-politics-how-ftc-v-kroger-illustrates-modern-role-state-attorney",
+      "delay": 500,
+      "selectors": ["document"],
+      "selectorExpansion": true,
+      "misMatchThreshold": 0.1,
+      "requireSameDimensions": false
+    },
+    {
+      "label": "online-archive > limitation liability act and dive boat acts impacts covered small passenger vessels",
+      "url": "https://q2-main-26-chicago-business-law-review.pantheonsite.io/online-archive/limitation-liability-act-and-dive-boat-acts-impacts-covered-small-passenger-vessels",
+      "referenceUrl": "https://businesslawreview.uchicago.edu/online-archive/limitation-liability-act-and-dive-boat-acts-impacts-covered-small-passenger-vessels",
+      "delay": 500,
+      "selectors": ["document"],
+      "selectorExpansion": true,
+      "misMatchThreshold": 0.1,
+      "requireSameDimensions": false
+    },
+    {
+      "label": "online-archive > eichleay trilemma",
+      "url": "https://q2-main-26-chicago-business-law-review.pantheonsite.io/online-archive/eichleay-trilemma",
+      "referenceUrl": "https://businesslawreview.uchicago.edu/online-archive/eichleay-trilemma",
+      "delay": 500,
+      "selectors": ["document"],
+      "selectorExpansion": true,
+      "misMatchThreshold": 0.1,
+      "requireSameDimensions": false
+    },
+    {
+      "label": "online-archive > beyond draft how nwsls cba challenges labor restrictions professional sports",
+      "url": "https://q2-main-26-chicago-business-law-review.pantheonsite.io/online-archive/beyond-draft-how-nwsls-cba-challenges-labor-restrictions-professional-sports",
+      "referenceUrl": "https://businesslawreview.uchicago.edu/online-archive/beyond-draft-how-nwsls-cba-challenges-labor-restrictions-professional-sports",
+      "delay": 500,
+      "selectors": ["document"],
+      "selectorExpansion": true,
+      "misMatchThreshold": 0.1,
+      "requireSameDimensions": false
+    },
+    {
+      "label": "online-archive > delaware supreme court tripadvisor incs decision go vegas sacrificing one save more",
+      "url": "https://q2-main-26-chicago-business-law-review.pantheonsite.io/online-archive/delaware-supreme-court-tripadvisor-incs-decision-go-vegas-sacrificing-one-save-more",
+      "referenceUrl": "https://businesslawreview.uchicago.edu/online-archive/delaware-supreme-court-tripadvisor-incs-decision-go-vegas-sacrificing-one-save-more",
+      "delay": 500,
+      "selectors": ["document"],
+      "selectorExpansion": true,
+      "misMatchThreshold": 0.1,
+      "requireSameDimensions": false
+    },
+    {
+      "label": "print-archive > musical chairs vertical antitrust should prevail over congressional payola",
+      "url": "https://q2-main-26-chicago-business-law-review.pantheonsite.io/print-archive/musical-chairs-vertical-antitrust-should-prevail-over-congressional-payola",
+      "referenceUrl": "https://businesslawreview.uchicago.edu/print-archive/musical-chairs-vertical-antitrust-should-prevail-over-congressional-payola",
+      "delay": 500,
+      "selectors": ["document"],
+      "selectorExpansion": true,
+      "misMatchThreshold": 0.1,
+      "requireSameDimensions": false
+    },
+    {
+      "label": "print-archive > who can tax telecommuters case economic presence regime",
+      "url": "https://q2-main-26-chicago-business-law-review.pantheonsite.io/print-archive/who-can-tax-telecommuters-case-economic-presence-regime",
+      "referenceUrl": "https://businesslawreview.uchicago.edu/print-archive/who-can-tax-telecommuters-case-economic-presence-regime",
+      "delay": 500,
+      "selectors": ["document"],
+      "selectorExpansion": true,
+      "misMatchThreshold": 0.1,
+      "requireSameDimensions": false
+    },
+    {
+      "label": "print-archive > creating system deal systemic risk private credit",
+      "url": "https://q2-main-26-chicago-business-law-review.pantheonsite.io/print-archive/creating-system-deal-systemic-risk-private-credit",
+      "referenceUrl": "https://businesslawreview.uchicago.edu/print-archive/creating-system-deal-systemic-risk-private-credit",
+      "delay": 500,
+      "selectors": ["document"],
+      "selectorExpansion": true,
+      "misMatchThreshold": 0.1,
+      "requireSameDimensions": false
+    },
+    {
+      "label": "print-archive > textualism pro employee force employment discrimination law",
+      "url": "https://q2-main-26-chicago-business-law-review.pantheonsite.io/print-archive/textualism-pro-employee-force-employment-discrimination-law",
+      "referenceUrl": "https://businesslawreview.uchicago.edu/print-archive/textualism-pro-employee-force-employment-discrimination-law",
+      "delay": 500,
+      "selectors": ["document"],
+      "selectorExpansion": true,
+      "misMatchThreshold": 0.1,
+      "requireSameDimensions": false
+    },
+    {
+      "label": "print-archive > risk return and restoration fundamental approach pre judgment interest",
+      "url": "https://q2-main-26-chicago-business-law-review.pantheonsite.io/print-archive/risk-return-and-restoration-fundamental-approach-pre-judgment-interest",
+      "referenceUrl": "https://businesslawreview.uchicago.edu/print-archive/risk-return-and-restoration-fundamental-approach-pre-judgment-interest",
+      "delay": 500,
+      "selectors": ["document"],
+      "selectorExpansion": true,
+      "misMatchThreshold": 0.1,
+      "requireSameDimensions": false
+    },
+    {
+      "label": "print-archive > premium justice egalitarian defense risk based insurance pricing",
+      "url": "https://q2-main-26-chicago-business-law-review.pantheonsite.io/print-archive/premium-justice-egalitarian-defense-risk-based-insurance-pricing",
+      "referenceUrl": "https://businesslawreview.uchicago.edu/print-archive/premium-justice-egalitarian-defense-risk-based-insurance-pricing",
+      "delay": 500,
+      "selectors": ["document"],
+      "selectorExpansion": true,
+      "misMatchThreshold": 0.1,
+      "requireSameDimensions": false
+    },
+    {
+      "label": "print-archive > lets nms texas implications texas stock exchange self regulation",
+      "url": "https://q2-main-26-chicago-business-law-review.pantheonsite.io/print-archive/lets-nms-texas-implications-texas-stock-exchange-self-regulation",
+      "referenceUrl": "https://businesslawreview.uchicago.edu/print-archive/lets-nms-texas-implications-texas-stock-exchange-self-regulation",
+      "delay": 500,
+      "selectors": ["document"],
+      "selectorExpansion": true,
+      "misMatchThreshold": 0.1,
+      "requireSameDimensions": false
+    },
+    {
+      "label": "print-archive > fraudulent transfer laws forgotten foundations",
+      "url": "https://q2-main-26-chicago-business-law-review.pantheonsite.io/print-archive/fraudulent-transfer-laws-forgotten-foundations",
+      "referenceUrl": "https://businesslawreview.uchicago.edu/print-archive/fraudulent-transfer-laws-forgotten-foundations",
+      "delay": 500,
+      "selectors": ["document"],
+      "selectorExpansion": true,
+      "misMatchThreshold": 0.1,
+      "requireSameDimensions": false
+    },
+    {
+      "label": "print-archive > are banks obsolete",
+      "url": "https://q2-main-26-chicago-business-law-review.pantheonsite.io/print-archive/are-banks-obsolete",
+      "referenceUrl": "https://businesslawreview.uchicago.edu/print-archive/are-banks-obsolete",
+      "delay": 500,
+      "selectors": ["document"],
+      "selectorExpansion": true,
+      "misMatchThreshold": 0.1,
+      "requireSameDimensions": false
+    },
+    {
+      "label": "online-archive > shifting winds offshore wind industry context administrative volatility",
+      "url": "https://q2-main-26-chicago-business-law-review.pantheonsite.io/online-archive/shifting-winds-offshore-wind-industry-context-administrative-volatility",
+      "referenceUrl": "https://businesslawreview.uchicago.edu/online-archive/shifting-winds-offshore-wind-industry-context-administrative-volatility",
+      "delay": 500,
+      "selectors": ["document"],
+      "selectorExpansion": true,
+      "misMatchThreshold": 0.1,
+      "requireSameDimensions": false
+    },
+    {
+      "label": "online-archive > dark side private equity",
+      "url": "https://q2-main-26-chicago-business-law-review.pantheonsite.io/online-archive/dark-side-private-equity",
+      "referenceUrl": "https://businesslawreview.uchicago.edu/online-archive/dark-side-private-equity",
+      "delay": 500,
+      "selectors": ["document"],
+      "selectorExpansion": true,
+      "misMatchThreshold": 0.1,
+      "requireSameDimensions": false
+    },
+    {
+      "label": "print-archive > pills world activism and esg",
+      "url": "https://q2-main-26-chicago-business-law-review.pantheonsite.io/print-archive/pills-world-activism-and-esg",
+      "referenceUrl": "https://businesslawreview.uchicago.edu/print-archive/pills-world-activism-and-esg",
+      "delay": 500,
+      "selectors": ["document"],
+      "selectorExpansion": true,
+      "misMatchThreshold": 0.1,
+      "requireSameDimensions": false
+    },
+    {
+      "label": "online-archive > 6th circuits nlrb v starbucks and keeping door open thryv remedies",
+      "url": "https://q2-main-26-chicago-business-law-review.pantheonsite.io/online-archive/6th-circuits-nlrb-v-starbucks-and-keeping-door-open-thryv-remedies",
+      "referenceUrl": "https://businesslawreview.uchicago.edu/online-archive/6th-circuits-nlrb-v-starbucks-and-keeping-door-open-thryv-remedies",
+      "delay": 500,
+      "selectors": ["document"],
+      "selectorExpansion": true,
+      "misMatchThreshold": 0.1,
+      "requireSameDimensions": false
+    },
+    {
+      "label": "online-archive > behavioral antitrust realism remedies and institutional design united states v",
+      "url": "https://q2-main-26-chicago-business-law-review.pantheonsite.io/online-archive/behavioral-antitrust-realism-remedies-and-institutional-design-united-states-v",
+      "referenceUrl": "https://businesslawreview.uchicago.edu/online-archive/behavioral-antitrust-realism-remedies-and-institutional-design-united-states-v",
+      "delay": 500,
+      "selectors": ["document"],
+      "selectorExpansion": true,
+      "misMatchThreshold": 0.1,
+      "requireSameDimensions": false
+    },
+    {
+      "label": "print-archive > easterbrook and fischel corporate purpose",
+      "url": "https://q2-main-26-chicago-business-law-review.pantheonsite.io/print-archive/easterbrook-and-fischel-corporate-purpose",
+      "referenceUrl": "https://businesslawreview.uchicago.edu/print-archive/easterbrook-and-fischel-corporate-purpose",
+      "delay": 500,
+      "selectors": ["document"],
+      "selectorExpansion": true,
+      "misMatchThreshold": 0.1,
+      "requireSameDimensions": false
+    },
+    {
+      "label": "print-archive > insider trading easterbrook and fischel and easterbrook vs fischel",
+      "url": "https://q2-main-26-chicago-business-law-review.pantheonsite.io/print-archive/insider-trading-easterbrook-and-fischel-and-easterbrook-vs-fischel",
+      "referenceUrl": "https://businesslawreview.uchicago.edu/print-archive/insider-trading-easterbrook-and-fischel-and-easterbrook-vs-fischel",
+      "delay": 500,
+      "selectors": ["document"],
+      "selectorExpansion": true,
+      "misMatchThreshold": 0.1,
+      "requireSameDimensions": false
+    },
+    {
+      "label": "print-archive > not profits esgs and economic structure corporate law",
+      "url": "https://q2-main-26-chicago-business-law-review.pantheonsite.io/print-archive/not-profits-esgs-and-economic-structure-corporate-law",
+      "referenceUrl": "https://businesslawreview.uchicago.edu/print-archive/not-profits-esgs-and-economic-structure-corporate-law",
+      "delay": 500,
+      "selectors": ["document"],
+      "selectorExpansion": true,
+      "misMatchThreshold": 0.1,
+      "requireSameDimensions": false
+    },
+    {
+      "label": "print-archive > win win wasnt managing stock markets negative effects american workers and other",
+      "url": "https://q2-main-26-chicago-business-law-review.pantheonsite.io/print-archive/win-win-wasnt-managing-stock-markets-negative-effects-american-workers-and-other",
+      "referenceUrl": "https://businesslawreview.uchicago.edu/print-archive/win-win-wasnt-managing-stock-markets-negative-effects-american-workers-and-other",
+      "delay": 500,
+      "selectors": ["document"],
+      "selectorExpansion": true,
+      "misMatchThreshold": 0.1,
+      "requireSameDimensions": false
+    },
+    {
+      "label": "print-archive > shadow contracts",
+      "url": "https://q2-main-26-chicago-business-law-review.pantheonsite.io/print-archive/shadow-contracts",
+      "referenceUrl": "https://businesslawreview.uchicago.edu/print-archive/shadow-contracts",
+      "delay": 500,
+      "selectors": ["document"],
+      "selectorExpansion": true,
+      "misMatchThreshold": 0.1,
+      "requireSameDimensions": false
+    },
+    {
+      "label": "print-archive > should there be corporate governance police",
+      "url": "https://q2-main-26-chicago-business-law-review.pantheonsite.io/print-archive/should-there-be-corporate-governance-police",
+      "referenceUrl": "https://businesslawreview.uchicago.edu/print-archive/should-there-be-corporate-governance-police",
+      "delay": 500,
+      "selectors": ["document"],
+      "selectorExpansion": true,
+      "misMatchThreshold": 0.1,
+      "requireSameDimensions": false
+    },
+    {
+      "label": "print-archive > endogenous choice stakes under common ownership",
+      "url": "https://q2-main-26-chicago-business-law-review.pantheonsite.io/print-archive/endogenous-choice-stakes-under-common-ownership",
+      "referenceUrl": "https://businesslawreview.uchicago.edu/print-archive/endogenous-choice-stakes-under-common-ownership",
+      "delay": 500,
+      "selectors": ["document"],
+      "selectorExpansion": true,
+      "misMatchThreshold": 0.1,
+      "requireSameDimensions": false
+    },
+    {
+      "label": "print-archive > new corporate governance",
+      "url": "https://q2-main-26-chicago-business-law-review.pantheonsite.io/print-archive/new-corporate-governance",
+      "referenceUrl": "https://businesslawreview.uchicago.edu/print-archive/new-corporate-governance",
+      "delay": 500,
+      "selectors": ["document"],
+      "selectorExpansion": true,
+      "misMatchThreshold": 0.1,
+      "requireSameDimensions": false
+    },
+    {
+      "label": "print-archive > rereading one share one vote principle it also matter competition",
+      "url": "https://q2-main-26-chicago-business-law-review.pantheonsite.io/print-archive/rereading-one-share-one-vote-principle-it-also-matter-competition",
+      "referenceUrl": "https://businesslawreview.uchicago.edu/print-archive/rereading-one-share-one-vote-principle-it-also-matter-competition",
+      "delay": 500,
+      "selectors": ["document"],
+      "selectorExpansion": true,
+      "misMatchThreshold": 0.1,
+      "requireSameDimensions": false
+    },
+    {
+      "label": "print-archive > purpose proposals",
+      "url": "https://q2-main-26-chicago-business-law-review.pantheonsite.io/print-archive/purpose-proposals",
+      "referenceUrl": "https://businesslawreview.uchicago.edu/print-archive/purpose-proposals",
+      "delay": 500,
+      "selectors": ["document"],
+      "selectorExpansion": true,
+      "misMatchThreshold": 0.1,
+      "requireSameDimensions": false
+    },
+    {
+      "label": "print-archive > hidden history securities damages",
+      "url": "https://q2-main-26-chicago-business-law-review.pantheonsite.io/print-archive/hidden-history-securities-damages",
+      "referenceUrl": "https://businesslawreview.uchicago.edu/print-archive/hidden-history-securities-damages",
+      "delay": 500,
+      "selectors": ["document"],
+      "selectorExpansion": true,
+      "misMatchThreshold": 0.1,
+      "requireSameDimensions": false
+    },
+    {
+      "label": "print-archive > just say no shareholder voting securities class actions",
+      "url": "https://q2-main-26-chicago-business-law-review.pantheonsite.io/print-archive/just-say-no-shareholder-voting-securities-class-actions",
+      "referenceUrl": "https://businesslawreview.uchicago.edu/print-archive/just-say-no-shareholder-voting-securities-class-actions",
+      "delay": 500,
+      "selectors": ["document"],
+      "selectorExpansion": true,
+      "misMatchThreshold": 0.1,
+      "requireSameDimensions": false
+    },
+    {
+      "label": "print-archive > competing views economic structure corporate law",
+      "url": "https://q2-main-26-chicago-business-law-review.pantheonsite.io/print-archive/competing-views-economic-structure-corporate-law",
+      "referenceUrl": "https://businesslawreview.uchicago.edu/print-archive/competing-views-economic-structure-corporate-law",
+      "delay": 500,
+      "selectors": ["document"],
+      "selectorExpansion": true,
+      "misMatchThreshold": 0.1,
+      "requireSameDimensions": false
+    },
+    {
+      "label": "print-archive > esg and private ordering",
+      "url": "https://q2-main-26-chicago-business-law-review.pantheonsite.io/print-archive/esg-and-private-ordering",
+      "referenceUrl": "https://businesslawreview.uchicago.edu/print-archive/esg-and-private-ordering",
+      "delay": 500,
+      "selectors": ["document"],
+      "selectorExpansion": true,
+      "misMatchThreshold": 0.1,
+      "requireSameDimensions": false
+    },
+    {
+      "label": "print-archive > material regulation out state production processes impermissible extraterritorial law",
+      "url": "https://q2-main-26-chicago-business-law-review.pantheonsite.io/print-archive/material-regulation-out-state-production-processes-impermissible-extraterritorial-law",
+      "referenceUrl": "https://businesslawreview.uchicago.edu/print-archive/material-regulation-out-state-production-processes-impermissible-extraterritorial-law",
+      "delay": 500,
+      "selectors": ["document"],
+      "selectorExpansion": true,
+      "misMatchThreshold": 0.1,
+      "requireSameDimensions": false
+    },
+    {
+      "label": "print-archive > unplugging heartbeat trades and reforming taxation etfs",
+      "url": "https://q2-main-26-chicago-business-law-review.pantheonsite.io/print-archive/unplugging-heartbeat-trades-and-reforming-taxation-etfs",
+      "referenceUrl": "https://businesslawreview.uchicago.edu/print-archive/unplugging-heartbeat-trades-and-reforming-taxation-etfs",
+      "delay": 500,
+      "selectors": ["document"],
+      "selectorExpansion": true,
+      "misMatchThreshold": 0.1,
+      "requireSameDimensions": false
+    },
+    {
+      "label": "print-archive > banking edge",
+      "url": "https://q2-main-26-chicago-business-law-review.pantheonsite.io/print-archive/banking-edge",
+      "referenceUrl": "https://businesslawreview.uchicago.edu/print-archive/banking-edge",
+      "delay": 500,
+      "selectors": ["document"],
+      "selectorExpansion": true,
+      "misMatchThreshold": 0.1,
+      "requireSameDimensions": false
+    },
+    {
+      "label": "print-archive > misuses sp 500",
+      "url": "https://q2-main-26-chicago-business-law-review.pantheonsite.io/print-archive/misuses-sp-500",
+      "referenceUrl": "https://businesslawreview.uchicago.edu/print-archive/misuses-sp-500",
+      "delay": 500,
+      "selectors": ["document"],
+      "selectorExpansion": true,
+      "misMatchThreshold": 0.1,
+      "requireSameDimensions": false
+    },
+    {
+      "label": "print-archive > critique american law institutes draft restatement corporate objective",
+      "url": "https://q2-main-26-chicago-business-law-review.pantheonsite.io/print-archive/critique-american-law-institutes-draft-restatement-corporate-objective",
+      "referenceUrl": "https://businesslawreview.uchicago.edu/print-archive/critique-american-law-institutes-draft-restatement-corporate-objective",
+      "delay": 500,
+      "selectors": ["document"],
+      "selectorExpansion": true,
+      "misMatchThreshold": 0.1,
+      "requireSameDimensions": false
+    },
+    {
+      "label": "online-archive > musk feared or loved delaware chancery courts controlling shareholder doctrine and",
+      "url": "https://q2-main-26-chicago-business-law-review.pantheonsite.io/online-archive/musk-feared-or-loved-delaware-chancery-courts-controlling-shareholder-doctrine-and",
+      "referenceUrl": "https://businesslawreview.uchicago.edu/online-archive/musk-feared-or-loved-delaware-chancery-courts-controlling-shareholder-doctrine-and",
+      "delay": 500,
+      "selectors": ["document"],
+      "selectorExpansion": true,
+      "misMatchThreshold": 0.1,
+      "requireSameDimensions": false
+    },
+    {
+      "label": "online-archive > shareholders get some slack section 11 direct listing pleading standard",
+      "url": "https://q2-main-26-chicago-business-law-review.pantheonsite.io/online-archive/shareholders-get-some-slack-section-11-direct-listing-pleading-standard",
+      "referenceUrl": "https://businesslawreview.uchicago.edu/online-archive/shareholders-get-some-slack-section-11-direct-listing-pleading-standard",
+      "delay": 500,
+      "selectors": ["document"],
+      "selectorExpansion": true,
+      "misMatchThreshold": 0.1,
+      "requireSameDimensions": false
+    },
+    {
+      "label": "online-archive > does sec have authority under howey regulate cryptocurrencies",
+      "url": "https://q2-main-26-chicago-business-law-review.pantheonsite.io/online-archive/does-sec-have-authority-under-howey-regulate-cryptocurrencies",
+      "referenceUrl": "https://businesslawreview.uchicago.edu/online-archive/does-sec-have-authority-under-howey-regulate-cryptocurrencies",
+      "delay": 500,
+      "selectors": ["document"],
+      "selectorExpansion": true,
+      "misMatchThreshold": 0.1,
+      "requireSameDimensions": false
+    },
+    {
+      "label": "online-archive > assessing biden administrations actions agriculture antitrust",
+      "url": "https://q2-main-26-chicago-business-law-review.pantheonsite.io/online-archive/assessing-biden-administrations-actions-agriculture-antitrust",
+      "referenceUrl": "https://businesslawreview.uchicago.edu/online-archive/assessing-biden-administrations-actions-agriculture-antitrust",
+      "delay": 500,
+      "selectors": ["document"],
+      "selectorExpansion": true,
+      "misMatchThreshold": 0.1,
+      "requireSameDimensions": false
+    },
+    {
+      "label": "online-archive > extraterritorial application lanham act",
+      "url": "https://q2-main-26-chicago-business-law-review.pantheonsite.io/online-archive/extraterritorial-application-lanham-act",
+      "referenceUrl": "https://businesslawreview.uchicago.edu/online-archive/extraterritorial-application-lanham-act",
+      "delay": 500,
+      "selectors": ["document"],
+      "selectorExpansion": true,
+      "misMatchThreshold": 0.1,
+      "requireSameDimensions": false
+    },
+    {
+      "label": "online-archive > discriminatory employment transfers new circuit split",
+      "url": "https://q2-main-26-chicago-business-law-review.pantheonsite.io/online-archive/discriminatory-employment-transfers-new-circuit-split",
+      "referenceUrl": "https://businesslawreview.uchicago.edu/online-archive/discriminatory-employment-transfers-new-circuit-split",
+      "delay": 500,
+      "selectors": ["document"],
+      "selectorExpansion": true,
+      "misMatchThreshold": 0.1,
+      "requireSameDimensions": false
+    },
+    {
+      "label": "online-archive > restructuring futures markets",
+      "url": "https://q2-main-26-chicago-business-law-review.pantheonsite.io/online-archive/restructuring-futures-markets",
+      "referenceUrl": "https://businesslawreview.uchicago.edu/online-archive/restructuring-futures-markets",
+      "delay": 500,
+      "selectors": ["document"],
+      "selectorExpansion": true,
+      "misMatchThreshold": 0.1,
+      "requireSameDimensions": false
+    },
+    {
+      "label": "online-archive > ftx illustration difficulties structuring crypto asset regulation and incentives",
+      "url": "https://q2-main-26-chicago-business-law-review.pantheonsite.io/online-archive/ftx-illustration-difficulties-structuring-crypto-asset-regulation-and-incentives",
+      "referenceUrl": "https://businesslawreview.uchicago.edu/online-archive/ftx-illustration-difficulties-structuring-crypto-asset-regulation-and-incentives",
+      "delay": 500,
+      "selectors": ["document"],
+      "selectorExpansion": true,
+      "misMatchThreshold": 0.1,
+      "requireSameDimensions": false
+    },
+    {
+      "label": "online-archive > court rejects johnson johnsons use texas two step tackle baby powder liability",
+      "url": "https://q2-main-26-chicago-business-law-review.pantheonsite.io/online-archive/court-rejects-johnson-johnsons-use-texas-two-step-tackle-baby-powder-liability",
+      "referenceUrl": "https://businesslawreview.uchicago.edu/online-archive/court-rejects-johnson-johnsons-use-texas-two-step-tackle-baby-powder-liability",
+      "delay": 500,
+      "selectors": ["document"],
+      "selectorExpansion": true,
+      "misMatchThreshold": 0.1,
+      "requireSameDimensions": false
+    },
+    {
+      "label": "online-archive > trouble tibble environmental social and governance esg and fiduciary duty",
+      "url": "https://q2-main-26-chicago-business-law-review.pantheonsite.io/online-archive/trouble-tibble-environmental-social-and-governance-esg-and-fiduciary-duty",
+      "referenceUrl": "https://businesslawreview.uchicago.edu/online-archive/trouble-tibble-environmental-social-and-governance-esg-and-fiduciary-duty",
+      "delay": 500,
+      "selectors": ["document"],
+      "selectorExpansion": true,
+      "misMatchThreshold": 0.1,
+      "requireSameDimensions": false
+    },
+    {
+      "label": "online-archive > commodity futures trading commission correct regulator virtual currency spot market",
+      "url": "https://q2-main-26-chicago-business-law-review.pantheonsite.io/online-archive/commodity-futures-trading-commission-correct-regulator-virtual-currency-spot-market",
+      "referenceUrl": "https://businesslawreview.uchicago.edu/online-archive/commodity-futures-trading-commission-correct-regulator-virtual-currency-spot-market",
+      "delay": 500,
+      "selectors": ["document"],
+      "selectorExpansion": true,
+      "misMatchThreshold": 0.1,
+      "requireSameDimensions": false
+    },
+    {
+      "label": "online-archive > supreme court systemic risk",
+      "url": "https://q2-main-26-chicago-business-law-review.pantheonsite.io/online-archive/supreme-court-systemic-risk",
+      "referenceUrl": "https://businesslawreview.uchicago.edu/online-archive/supreme-court-systemic-risk",
+      "delay": 500,
+      "selectors": ["document"],
+      "selectorExpansion": true,
+      "misMatchThreshold": 0.1,
+      "requireSameDimensions": false
+    },
+    {
+      "label": "online-archive > regulatory uncertainty and business impact executive orders against investment",
+      "url": "https://q2-main-26-chicago-business-law-review.pantheonsite.io/online-archive/regulatory-uncertainty-and-business-impact-executive-orders-against-investment",
+      "referenceUrl": "https://businesslawreview.uchicago.edu/online-archive/regulatory-uncertainty-and-business-impact-executive-orders-against-investment",
+      "delay": 500,
+      "selectors": ["document"],
+      "selectorExpansion": true,
+      "misMatchThreshold": 0.1,
+      "requireSameDimensions": false
+    },
+    {
+      "label": "about",
+      "url": "https://q2-main-26-chicago-business-law-review.pantheonsite.io/about",
+      "referenceUrl": "https://businesslawreview.uchicago.edu/about",
+      "delay": 500,
+      "selectors": ["document"],
+      "selectorExpansion": true,
+      "misMatchThreshold": 0.1,
+      "requireSameDimensions": false
+    },
+    {
+      "label": "2022-2023-editorial-board",
+      "url": "https://q2-main-26-chicago-business-law-review.pantheonsite.io/2022-2023-editorial-board",
+      "referenceUrl": "https://businesslawreview.uchicago.edu/2022-2023-editorial-board",
+      "delay": 500,
+      "selectors": ["document"],
+      "selectorExpansion": true,
+      "misMatchThreshold": 0.1,
+      "requireSameDimensions": false
+    },
+    {
+      "label": "2021-2022-editorial-board",
+      "url": "https://q2-main-26-chicago-business-law-review.pantheonsite.io/2021-2022-editorial-board",
+      "referenceUrl": "https://businesslawreview.uchicago.edu/2021-2022-editorial-board",
+      "delay": 500,
+      "selectors": ["document"],
+      "selectorExpansion": true,
+      "misMatchThreshold": 0.1,
+      "requireSameDimensions": false
+    },
+    {
+      "label": "symposia",
+      "url": "https://q2-main-26-chicago-business-law-review.pantheonsite.io/symposia",
+      "referenceUrl": "https://businesslawreview.uchicago.edu/symposia",
+      "delay": 500,
+      "selectors": ["document"],
+      "selectorExpansion": true,
+      "misMatchThreshold": 0.1,
+      "requireSameDimensions": false
+    },
+    {
+      "label": "symposium > economic structure corporate law thirty retrospective work easterbrook fischel",
+      "url": "https://q2-main-26-chicago-business-law-review.pantheonsite.io/symposium/economic-structure-corporate-law-thirty-retrospective-work-easterbrook-fischel",
+      "referenceUrl": "https://businesslawreview.uchicago.edu/symposium/economic-structure-corporate-law-thirty-retrospective-work-easterbrook-fischel",
+      "delay": 500,
+      "selectors": ["document"],
+      "selectorExpansion": true,
+      "misMatchThreshold": 0.1,
+      "requireSameDimensions": false
+    },
+    {
+      "label": "about > how join",
+      "url": "https://q2-main-26-chicago-business-law-review.pantheonsite.io/about/how-join",
+      "referenceUrl": "https://businesslawreview.uchicago.edu/about/how-join",
+      "delay": 500,
+      "selectors": ["document"],
+      "selectorExpansion": true,
+      "misMatchThreshold": 0.1,
+      "requireSameDimensions": false
+    },
+    {
+      "label": "submission-guidelines",
+      "url": "https://q2-main-26-chicago-business-law-review.pantheonsite.io/submission-guidelines",
+      "referenceUrl": "https://businesslawreview.uchicago.edu/submission-guidelines",
+      "delay": 500,
+      "selectors": ["document"],
+      "selectorExpansion": true,
+      "misMatchThreshold": 0.1,
+      "requireSameDimensions": false
+    },
+    {
+      "label": "online-archive > antitrust complaints filed against ticketmaster and live nation california overview",
+      "url": "https://q2-main-26-chicago-business-law-review.pantheonsite.io/online-archive/antitrust-complaints-filed-against-ticketmaster-and-live-nation-california-overview",
+      "referenceUrl": "https://businesslawreview.uchicago.edu/online-archive/antitrust-complaints-filed-against-ticketmaster-and-live-nation-california-overview",
+      "delay": 500,
+      "selectors": ["document"],
+      "selectorExpansion": true,
+      "misMatchThreshold": 0.1,
+      "requireSameDimensions": false
+    },
+    {
+      "label": "online-archive > wireless investors movement",
+      "url": "https://q2-main-26-chicago-business-law-review.pantheonsite.io/online-archive/wireless-investors-movement",
+      "referenceUrl": "https://businesslawreview.uchicago.edu/online-archive/wireless-investors-movement",
+      "delay": 500,
+      "selectors": ["document"],
+      "selectorExpansion": true,
+      "misMatchThreshold": 0.1,
+      "requireSameDimensions": false
+    },
+    {
+      "label": "online-archive > startup investing and venture daos",
+      "url": "https://q2-main-26-chicago-business-law-review.pantheonsite.io/online-archive/startup-investing-and-venture-daos",
+      "referenceUrl": "https://businesslawreview.uchicago.edu/online-archive/startup-investing-and-venture-daos",
+      "delay": 500,
+      "selectors": ["document"],
+      "selectorExpansion": true,
+      "misMatchThreshold": 0.1,
+      "requireSameDimensions": false
+    },
+    {
+      "label": "print-archive",
+      "url": "https://q2-main-26-chicago-business-law-review.pantheonsite.io/print-archive",
+      "referenceUrl": "https://businesslawreview.uchicago.edu/print-archive",
+      "delay": 500,
+      "selectors": ["document"],
+      "selectorExpansion": true,
+      "misMatchThreshold": 0.1,
+      "requireSameDimensions": false
+    },
+    {
+      "label": "online-archive > there no passing injury you never suffered revisiting bypassed distributor problem",
+      "url": "https://q2-main-26-chicago-business-law-review.pantheonsite.io/online-archive/there-no-passing-injury-you-never-suffered-revisiting-bypassed-distributor-problem",
+      "referenceUrl": "https://businesslawreview.uchicago.edu/online-archive/there-no-passing-injury-you-never-suffered-revisiting-bypassed-distributor-problem",
+      "delay": 500,
+      "selectors": ["document"],
+      "selectorExpansion": true,
+      "misMatchThreshold": 0.1,
+      "requireSameDimensions": false
+    },
+    {
+      "label": "2023-2024-editorial-board",
+      "url": "https://q2-main-26-chicago-business-law-review.pantheonsite.io/2023-2024-editorial-board",
+      "referenceUrl": "https://businesslawreview.uchicago.edu/2023-2024-editorial-board",
+      "delay": 500,
+      "selectors": ["document"],
+      "selectorExpansion": true,
+      "misMatchThreshold": 0.1,
+      "requireSameDimensions": false
+    },
+    {
+      "label": "print-archive > antitrust reform digital era skeptical perspective",
+      "url": "https://q2-main-26-chicago-business-law-review.pantheonsite.io/print-archive/antitrust-reform-digital-era-skeptical-perspective",
+      "referenceUrl": "https://businesslawreview.uchicago.edu/print-archive/antitrust-reform-digital-era-skeptical-perspective",
+      "delay": 500,
+      "selectors": ["document"],
+      "selectorExpansion": true,
+      "misMatchThreshold": 0.1,
+      "requireSameDimensions": false
+    },
+    {
+      "label": "print-archive > workers world differentiate expanding protections workers age labor antitrust",
+      "url": "https://q2-main-26-chicago-business-law-review.pantheonsite.io/print-archive/workers-world-differentiate-expanding-protections-workers-age-labor-antitrust",
+      "referenceUrl": "https://businesslawreview.uchicago.edu/print-archive/workers-world-differentiate-expanding-protections-workers-age-labor-antitrust",
+      "delay": 500,
+      "selectors": ["document"],
+      "selectorExpansion": true,
+      "misMatchThreshold": 0.1,
+      "requireSameDimensions": false
+    },
+    {
+      "label": "print-archive > disclosure gap market order flow",
+      "url": "https://q2-main-26-chicago-business-law-review.pantheonsite.io/print-archive/disclosure-gap-market-order-flow",
+      "referenceUrl": "https://businesslawreview.uchicago.edu/print-archive/disclosure-gap-market-order-flow",
+      "delay": 500,
+      "selectors": ["document"],
+      "selectorExpansion": true,
+      "misMatchThreshold": 0.1,
+      "requireSameDimensions": false
+    },
+    {
+      "label": "print-archive > commission goes walmart changing patterns ftc enforcement",
+      "url": "https://q2-main-26-chicago-business-law-review.pantheonsite.io/print-archive/commission-goes-walmart-changing-patterns-ftc-enforcement",
+      "referenceUrl": "https://businesslawreview.uchicago.edu/print-archive/commission-goes-walmart-changing-patterns-ftc-enforcement",
+      "delay": 500,
+      "selectors": ["document"],
+      "selectorExpansion": true,
+      "misMatchThreshold": 0.1,
+      "requireSameDimensions": false
+    },
+    {
+      "label": "print-archive > how fix doj privilege teams",
+      "url": "https://q2-main-26-chicago-business-law-review.pantheonsite.io/print-archive/how-fix-doj-privilege-teams",
+      "referenceUrl": "https://businesslawreview.uchicago.edu/print-archive/how-fix-doj-privilege-teams",
+      "delay": 500,
+      "selectors": ["document"],
+      "selectorExpansion": true,
+      "misMatchThreshold": 0.1,
+      "requireSameDimensions": false
+    },
+    {
+      "label": "print-archive > chinese antitrust paradox",
+      "url": "https://q2-main-26-chicago-business-law-review.pantheonsite.io/print-archive/chinese-antitrust-paradox",
+      "referenceUrl": "https://businesslawreview.uchicago.edu/print-archive/chinese-antitrust-paradox",
+      "delay": 500,
+      "selectors": ["document"],
+      "selectorExpansion": true,
+      "misMatchThreshold": 0.1,
+      "requireSameDimensions": false
+    },
+    {
+      "label": "print-archive > proceduralism delawares legacy",
+      "url": "https://q2-main-26-chicago-business-law-review.pantheonsite.io/print-archive/proceduralism-delawares-legacy",
+      "referenceUrl": "https://businesslawreview.uchicago.edu/print-archive/proceduralism-delawares-legacy",
+      "delay": 500,
+      "selectors": ["document"],
+      "selectorExpansion": true,
+      "misMatchThreshold": 0.1,
+      "requireSameDimensions": false
+    },
+    {
+      "label": "symposia > 2024 corporations role politics",
+      "url": "https://q2-main-26-chicago-business-law-review.pantheonsite.io/symposia/2024-corporations-role-politics",
+      "referenceUrl": "https://businesslawreview.uchicago.edu/symposia/2024-corporations-role-politics",
+      "delay": 500,
+      "selectors": ["document"],
+      "selectorExpansion": true,
+      "misMatchThreshold": 0.1,
+      "requireSameDimensions": false
+    },
+    {
+      "label": "online-archive > hedge fund activism engine no 1",
+      "url": "https://q2-main-26-chicago-business-law-review.pantheonsite.io/online-archive/hedge-fund-activism-engine-no-1",
+      "referenceUrl": "https://businesslawreview.uchicago.edu/online-archive/hedge-fund-activism-engine-no-1",
+      "delay": 500,
+      "selectors": ["document"],
+      "selectorExpansion": true,
+      "misMatchThreshold": 0.1,
+      "requireSameDimensions": false
+    },
+    {
+      "label": "online-archive > rethinking limits revlons general prohibition exploring interference corporate",
+      "url": "https://q2-main-26-chicago-business-law-review.pantheonsite.io/online-archive/rethinking-limits-revlons-general-prohibition-exploring-interference-corporate",
+      "referenceUrl": "https://businesslawreview.uchicago.edu/online-archive/rethinking-limits-revlons-general-prohibition-exploring-interference-corporate",
+      "delay": 500,
+      "selectors": ["document"],
+      "selectorExpansion": true,
+      "misMatchThreshold": 0.1,
+      "requireSameDimensions": false
+    },
+    {
+      "label": "online-archive > blank spaces analyzing reforms chicagos commercial vacant lot problem",
+      "url": "https://q2-main-26-chicago-business-law-review.pantheonsite.io/online-archive/blank-spaces-analyzing-reforms-chicagos-commercial-vacant-lot-problem",
+      "referenceUrl": "https://businesslawreview.uchicago.edu/online-archive/blank-spaces-analyzing-reforms-chicagos-commercial-vacant-lot-problem",
+      "delay": 500,
+      "selectors": ["document"],
+      "selectorExpansion": true,
+      "misMatchThreshold": 0.1,
+      "requireSameDimensions": false
+    },
+    {
+      "label": "online-archive > employee asset owner how messis inter miami deal changing game american soccer",
+      "url": "https://q2-main-26-chicago-business-law-review.pantheonsite.io/online-archive/employee-asset-owner-how-messis-inter-miami-deal-changing-game-american-soccer",
+      "referenceUrl": "https://businesslawreview.uchicago.edu/online-archive/employee-asset-owner-how-messis-inter-miami-deal-changing-game-american-soccer",
+      "delay": 500,
+      "selectors": ["document"],
+      "selectorExpansion": true,
+      "misMatchThreshold": 0.1,
+      "requireSameDimensions": false
+    },
+    {
+      "label": "online-archive > aligning incentives finding better way forward special purpose acquisition companies",
+      "url": "https://q2-main-26-chicago-business-law-review.pantheonsite.io/online-archive/aligning-incentives-finding-better-way-forward-special-purpose-acquisition-companies",
+      "referenceUrl": "https://businesslawreview.uchicago.edu/online-archive/aligning-incentives-finding-better-way-forward-special-purpose-acquisition-companies",
+      "delay": 500,
+      "selectors": ["document"],
+      "selectorExpansion": true,
+      "misMatchThreshold": 0.1,
+      "requireSameDimensions": false
+    },
+    {
+      "label": "online-archive > pitfalls associated expansion energy tax credits",
+      "url": "https://q2-main-26-chicago-business-law-review.pantheonsite.io/online-archive/pitfalls-associated-expansion-energy-tax-credits",
+      "referenceUrl": "https://businesslawreview.uchicago.edu/online-archive/pitfalls-associated-expansion-energy-tax-credits",
+      "delay": 500,
+      "selectors": ["document"],
+      "selectorExpansion": true,
+      "misMatchThreshold": 0.1,
+      "requireSameDimensions": false
+    },
+    {
+      "label": "online-archive > historical custom and custom house how custom house governance 1789 early 1800s",
+      "url": "https://q2-main-26-chicago-business-law-review.pantheonsite.io/online-archive/historical-custom-and-custom-house-how-custom-house-governance-1789-early-1800s",
+      "referenceUrl": "https://businesslawreview.uchicago.edu/online-archive/historical-custom-and-custom-house-how-custom-house-governance-1789-early-1800s",
+      "delay": 500,
+      "selectors": ["document"],
+      "selectorExpansion": true,
+      "misMatchThreshold": 0.1,
+      "requireSameDimensions": false
+    },
+    {
+      "label": "print-archive > ascertainable standards define boundaries secs rulemaking authority",
+      "url": "https://q2-main-26-chicago-business-law-review.pantheonsite.io/print-archive/ascertainable-standards-define-boundaries-secs-rulemaking-authority",
+      "referenceUrl": "https://businesslawreview.uchicago.edu/print-archive/ascertainable-standards-define-boundaries-secs-rulemaking-authority",
+      "delay": 500,
+      "selectors": ["document"],
+      "selectorExpansion": true,
+      "misMatchThreshold": 0.1,
+      "requireSameDimensions": false
+    },
+    {
+      "label": "print-archive > corporate governance and risk taking statistical approach",
+      "url": "https://q2-main-26-chicago-business-law-review.pantheonsite.io/print-archive/corporate-governance-and-risk-taking-statistical-approach",
+      "referenceUrl": "https://businesslawreview.uchicago.edu/print-archive/corporate-governance-and-risk-taking-statistical-approach",
+      "delay": 500,
+      "selectors": ["document"],
+      "selectorExpansion": true,
+      "misMatchThreshold": 0.1,
+      "requireSameDimensions": false
+    },
+    {
+      "label": "online-archive > incorporated standards and fair use remaining uncertainties set stage further",
+      "url": "https://q2-main-26-chicago-business-law-review.pantheonsite.io/online-archive/incorporated-standards-and-fair-use-remaining-uncertainties-set-stage-further",
+      "referenceUrl": "https://businesslawreview.uchicago.edu/online-archive/incorporated-standards-and-fair-use-remaining-uncertainties-set-stage-further",
+      "delay": 500,
+      "selectors": ["document"],
+      "selectorExpansion": true,
+      "misMatchThreshold": 0.1,
+      "requireSameDimensions": false
+    },
+    {
+      "label": "online-archive",
+      "url": "https://q2-main-26-chicago-business-law-review.pantheonsite.io/online-archive",
+      "referenceUrl": "https://businesslawreview.uchicago.edu/online-archive",
+      "delay": 500,
+      "selectors": ["document"],
+      "selectorExpansion": true,
+      "misMatchThreshold": 0.1,
+      "requireSameDimensions": false
+    },
+    {
+      "label": "print-archive > insider abstention and rule 10b5 1 plans",
+      "url": "https://q2-main-26-chicago-business-law-review.pantheonsite.io/print-archive/insider-abstention-and-rule-10b5-1-plans",
+      "referenceUrl": "https://businesslawreview.uchicago.edu/print-archive/insider-abstention-and-rule-10b5-1-plans",
+      "delay": 500,
+      "selectors": ["document"],
+      "selectorExpansion": true,
+      "misMatchThreshold": 0.1,
+      "requireSameDimensions": false
+    },
+    {
+      "label": "print-archive > killer acquisitions reexamined economic hyperbole age populist antitrust",
+      "url": "https://q2-main-26-chicago-business-law-review.pantheonsite.io/print-archive/killer-acquisitions-reexamined-economic-hyperbole-age-populist-antitrust",
+      "referenceUrl": "https://businesslawreview.uchicago.edu/print-archive/killer-acquisitions-reexamined-economic-hyperbole-age-populist-antitrust",
+      "delay": 500,
+      "selectors": ["document"],
+      "selectorExpansion": true,
+      "misMatchThreshold": 0.1,
+      "requireSameDimensions": false
+    },
+    {
+      "label": "print-archive > can machines commit crimes under us antitrust laws",
+      "url": "https://q2-main-26-chicago-business-law-review.pantheonsite.io/print-archive/can-machines-commit-crimes-under-us-antitrust-laws",
+      "referenceUrl": "https://businesslawreview.uchicago.edu/print-archive/can-machines-commit-crimes-under-us-antitrust-laws",
+      "delay": 500,
+      "selectors": ["document"],
+      "selectorExpansion": true,
+      "misMatchThreshold": 0.1,
+      "requireSameDimensions": false
+    },
+    {
+      "label": "online-archive > deferred prosecution agreements antitrust enforcement efficient alternative pleas",
+      "url": "https://q2-main-26-chicago-business-law-review.pantheonsite.io/online-archive/deferred-prosecution-agreements-antitrust-enforcement-efficient-alternative-pleas",
+      "referenceUrl": "https://businesslawreview.uchicago.edu/online-archive/deferred-prosecution-agreements-antitrust-enforcement-efficient-alternative-pleas",
+      "delay": 500,
+      "selectors": ["document"],
+      "selectorExpansion": true,
+      "misMatchThreshold": 0.1,
+      "requireSameDimensions": false
+    },
+    {
+      "label": "online-archive > comparing eu ai act proposed ai related legislation us",
+      "url": "https://q2-main-26-chicago-business-law-review.pantheonsite.io/online-archive/comparing-eu-ai-act-proposed-ai-related-legislation-us",
+      "referenceUrl": "https://businesslawreview.uchicago.edu/online-archive/comparing-eu-ai-act-proposed-ai-related-legislation-us",
+      "delay": 500,
+      "selectors": ["document"],
+      "selectorExpansion": true,
+      "misMatchThreshold": 0.1,
+      "requireSameDimensions": false
+    },
+    {
+      "label": "about > masthead",
+      "url": "https://q2-main-26-chicago-business-law-review.pantheonsite.io/about/masthead",
+      "referenceUrl": "https://businesslawreview.uchicago.edu/about/masthead",
+      "delay": 500,
+      "selectors": ["document"],
+      "selectorExpansion": true,
+      "misMatchThreshold": 0.1,
+      "requireSameDimensions": false
+    },
+    {
+      "label": "online-archive > opening door right repair deere co and its implications 0",
+      "url": "https://q2-main-26-chicago-business-law-review.pantheonsite.io/online-archive/opening-door-right-repair-deere-co-and-its-implications-0",
+      "referenceUrl": "https://businesslawreview.uchicago.edu/online-archive/opening-door-right-repair-deere-co-and-its-implications-0",
+      "delay": 500,
+      "selectors": ["document"],
+      "selectorExpansion": true,
+      "misMatchThreshold": 0.1,
+      "requireSameDimensions": false
+    },
+    {
+      "label": "masthead-archive",
+      "url": "https://q2-main-26-chicago-business-law-review.pantheonsite.io/masthead-archive",
+      "referenceUrl": "https://businesslawreview.uchicago.edu/masthead-archive",
+      "delay": 500,
+      "selectors": ["document"],
+      "selectorExpansion": true,
+      "misMatchThreshold": 0.1,
+      "requireSameDimensions": false
+    },
+    {
+      "label": "online-archive > developing coherent national strategy artificial intelligence ai and copyright law",
+      "url": "https://q2-main-26-chicago-business-law-review.pantheonsite.io/online-archive/developing-coherent-national-strategy-artificial-intelligence-ai-and-copyright-law",
+      "referenceUrl": "https://businesslawreview.uchicago.edu/online-archive/developing-coherent-national-strategy-artificial-intelligence-ai-and-copyright-law",
+      "delay": 500,
+      "selectors": ["document"],
+      "selectorExpansion": true,
+      "misMatchThreshold": 0.1,
+      "requireSameDimensions": false
+    },
+    {
+      "label": "print-archive > free markets and free speech understanding limits noerr pennington doctrine",
+      "url": "https://q2-main-26-chicago-business-law-review.pantheonsite.io/print-archive/free-markets-and-free-speech-understanding-limits-noerr-pennington-doctrine",
+      "referenceUrl": "https://businesslawreview.uchicago.edu/print-archive/free-markets-and-free-speech-understanding-limits-noerr-pennington-doctrine",
+      "delay": 500,
+      "selectors": ["document"],
+      "selectorExpansion": true,
+      "misMatchThreshold": 0.1,
+      "requireSameDimensions": false
+    },
+    {
+      "label": "print-archive > private equity investment health care and ineffective antitrust regulations",
+      "url": "https://q2-main-26-chicago-business-law-review.pantheonsite.io/print-archive/private-equity-investment-health-care-and-ineffective-antitrust-regulations",
+      "referenceUrl": "https://businesslawreview.uchicago.edu/print-archive/private-equity-investment-health-care-and-ineffective-antitrust-regulations",
+      "delay": 500,
+      "selectors": ["document"],
+      "selectorExpansion": true,
+      "misMatchThreshold": 0.1,
+      "requireSameDimensions": false
+    },
+    {
+      "label": "print-archive > twin inadequacies ftcs recent biometrics policy statement",
+      "url": "https://q2-main-26-chicago-business-law-review.pantheonsite.io/print-archive/twin-inadequacies-ftcs-recent-biometrics-policy-statement",
+      "referenceUrl": "https://businesslawreview.uchicago.edu/print-archive/twin-inadequacies-ftcs-recent-biometrics-policy-statement",
+      "delay": 500,
+      "selectors": ["document"],
+      "selectorExpansion": true,
+      "misMatchThreshold": 0.1,
+      "requireSameDimensions": false
+    },
+    {
+      "label": "print-archive > nonprofit corporations politics entitycoordination tension",
+      "url": "https://q2-main-26-chicago-business-law-review.pantheonsite.io/print-archive/nonprofit-corporations-politics-entitycoordination-tension",
+      "referenceUrl": "https://businesslawreview.uchicago.edu/print-archive/nonprofit-corporations-politics-entitycoordination-tension",
+      "delay": 500,
+      "selectors": ["document"],
+      "selectorExpansion": true,
+      "misMatchThreshold": 0.1,
+      "requireSameDimensions": false
+    },
+    {
+      "label": "print-archive > lawbreaking lawmaking",
+      "url": "https://q2-main-26-chicago-business-law-review.pantheonsite.io/print-archive/lawbreaking-lawmaking",
+      "referenceUrl": "https://businesslawreview.uchicago.edu/print-archive/lawbreaking-lawmaking",
+      "delay": 500,
+      "selectors": ["document"],
+      "selectorExpansion": true,
+      "misMatchThreshold": 0.1,
+      "requireSameDimensions": false
+    },
+    {
+      "label": "print-archive > surprising survival so far corporate contribution ban",
+      "url": "https://q2-main-26-chicago-business-law-review.pantheonsite.io/print-archive/surprising-survival-so-far-corporate-contribution-ban",
+      "referenceUrl": "https://businesslawreview.uchicago.edu/print-archive/surprising-survival-so-far-corporate-contribution-ban",
+      "delay": 500,
+      "selectors": ["document"],
+      "selectorExpansion": true,
+      "misMatchThreshold": 0.1,
+      "requireSameDimensions": false
+    },
+    {
+      "label": "print-archive > corporate participation social debates",
+      "url": "https://q2-main-26-chicago-business-law-review.pantheonsite.io/print-archive/corporate-participation-social-debates",
+      "referenceUrl": "https://businesslawreview.uchicago.edu/print-archive/corporate-participation-social-debates",
+      "delay": 500,
+      "selectors": ["document"],
+      "selectorExpansion": true,
+      "misMatchThreshold": 0.1,
+      "requireSameDimensions": false
+    },
+    {
+      "label": "print-archive > how did corporations get stuck politics and can they escape",
+      "url": "https://q2-main-26-chicago-business-law-review.pantheonsite.io/print-archive/how-did-corporations-get-stuck-politics-and-can-they-escape",
+      "referenceUrl": "https://businesslawreview.uchicago.edu/print-archive/how-did-corporations-get-stuck-politics-and-can-they-escape",
+      "delay": 500,
+      "selectors": ["document"],
+      "selectorExpansion": true,
+      "misMatchThreshold": 0.1,
+      "requireSameDimensions": false
+    }
+  ],
+  "paths": {
+    "bitmaps_reference": "backstop_data/bitmaps_reference",
+    "bitmaps_test": "backstop_data/bitmaps_test",
+    "engine_scripts": "backstop_data/engine_scripts",
+    "html_report": "backstop_data/html_report",
+    "ci_report": "backstop_data/ci_report"
+  },
+  "report": ["browser"],
+  "engine": "puppeteer",
+  "engineOptions": {
+    "args": ["--no-sandbox", "--disable-setuid-sandbox"]
+  },
+  "asyncCaptureLimit": 5,
+  "asyncCompareLimit": 50,
+  "debug": false,
+  "debugWindow": false
+}
